@@ -1,0 +1,79 @@
+<block wx:if="{{isLogin}}"> 
+	<ccmini-cmpt-comm-list    isSelfNav="{{true}}" _params="{{_params}}"  selfNavPic="../../../images/my/top.jpg" style="search-form-client" type="album" search="{{search}}" _menus="{{sortMenus}}" _items="{{sortItems}}" router="album/list"
+		topBottom="120" placeholder="搜索相册标题" returnUrl='/pages/album/album_index' bind:myCommListEvent="myCommListListener">
+
+		<view slot="searchEnd" >
+			<button bindtap="url" data-url="album_add"
+				class="btn mid round bg-darkgreen light bg-skin1 margin-right-s">+ 创建</button>
+		</view>
+
+		<!-- List Begin --> 
+		<view class="text-pic-list-box">  
+
+			<view class="item shadow"  wx:for="{{dataList.list}}" wx:key="index" bindtap="url" data-url="album_detail?id={{item._id}}"> 
+				
+				<view wx:if="{{sortType=='sort' && index < 5}}" class="corner">{{index+1}}.</view>
+				<view class="title content-cut-two">
+					<view class="news_date">
+						<view class="news_date_day">{{item.day}}</view>
+						<view class="news_date_month">{{item.month}}</view>
+						<view class="news_date_line"></view>
+					</view>
+					<view class="title-item text-cut">{{item.ALBUM_TITLE}} 
+						<text wx:if="{{item.ALBUM_ORDER==0}}"  class="tag margin-left-xs small bg-darkgreen round bg-skin1">置顶</text>
+					</view>
+					<view class="author">
+						<view class="av">
+							<image lazy-load="{{true}}" 
+								src="{{item.USER_DETAIL.USER_PIC}}"
+								class="avatar xs round margin-right-xxs" />
+						</view> 
+					</view>
+				</view>
+				
+				<view class="pic-list"> 
+					<view  class="pic" wx:for="{{item.ALBUM_PIC}}"  wx:if="{{index<3}}"  wx:key="key" wx:for-item="itm">
+						<image class="pic-item loading {{index==2&&item.ALBUM_PIC.length>3?'blur':''}}"  wx:if="{{index<3}}"  lazy-load="{{true}}" mode="aspectFill" 
+						src="{{itm}}">	
+						<view wx:if="{{index==2&&item.ALBUM_PIC.length>3}}" class="blur"></view>
+						</image> 
+						<view wx:if="{{index==2&&item.ALBUM_PIC.length>3}}" class="pic-n">+{{item.ALBUM_PIC.length-3}}</view>
+					</view>  
+				</view>
+				<view class="pic-like">
+					<view class="num">{{item.ALBUM_VIEW_CNT}}人</view>
+					<viwe>觉得很赞</viwe>
+				</view>
+
+				<!--
+				<view class="pic-like-av">
+					<view class="item-list">
+						<image wx:for="{{6}}" lazy-load="{{true}}" 
+								src="{{item.USER_DETAIL.USER_PIC}}"
+								class="avatar xs round margin-right-xxs" />
+					</view>
+					<view class="more">+42人</view> 
+				</view>-->
+
+			 
+			</view> 
+
+			<!--load begin-->
+			<import src="../../ccmini-tpls/public/list_load_tpl.wxml" />
+			<template is="listLoadTpl" data="{{skin,dataList}}" />
+			<!--load end-->
+
+		</view>  
+
+		<view style="height:400rpx;"></view>
+		<!-- List END -->
+	</ccmini-cmpt-comm-list>
+
+	<!--  button Begin -->
+ 
+	<!--  button END -->
+
+</block>
+
+<import src="../../ccmini-tpls/public/menu_tpl.wxml" />
+<template is="menuTpl"  />

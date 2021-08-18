@@ -1,0 +1,59 @@
+{
+	"pages": [
+		"photo/pages/album/album_index",
+		"photo/pages/my/index/my_index",
+		"photo/pages/register/reg_step1",
+		"photo/pages/register/reg_step2",
+		"photo/pages/register/reg_step3",
+		"photo/pages/my/base/my_base",
+		"photo/pages/my/reload/my_reload",
+		"photo/pages/search/search",
+		"photo/pages/admin/user/admin_user_list",
+		"photo/pages/admin/user/admin_user_detail",
+		"photo/pages/admin/index/admin_login",
+		"photo/pages/admin/index/admin_home", 
+		"photo/pages/admin/setup/admin_setup",
+		"photo/pages/about/about",
+		"photo/pages/about/hint",
+
+	
+		"photo/pages/album/album_add",
+		"photo/pages/album/album_edit",
+		"photo/pages/album/album_detail",
+		"photo/pages/my/album/my_album",
+		"photo/pages/admin/album/admin_album_list"
+	],
+	"window": {
+		"backgroundColor": "#f1f1f1",
+		"backgroundTextStyle": "light",
+		"navigationBarBackgroundColor": "#ffffff",
+		"navigationBarTitleText": "CC相册小程序",
+		"navigationBarTextStyle": "black"
+	},
+	"tabBar": {
+		"backgroundColor": "#fefefe",
+		"color": "#999999",
+		"selectedColor": "#4353B8",
+		"list": [  
+			{
+				"pagePath": "photo/pages/album/album_index",
+				"text": "相册",
+				"iconPath": "/photo/images/tabbar/album.jpg",
+				"selectedIconPath": "/photo/images/tabbar/album_cur.jpg"
+			},
+			{
+				"pagePath": "photo/pages/album/album_add", 
+				"text": "添加",
+				"iconPath": "/photo/images/tabbar/add.png",
+				"selectedIconPath": "/photo/images/tabbar/add_cur.png"
+			},
+			{
+				"pagePath": "photo/pages/my/index/my_index",
+				"text": "个人中心",
+				"iconPath": "/photo/images/tabbar/my.jpg",
+				"selectedIconPath": "/photo/images/tabbar/my_cur.jpg"
+			}
+		]
+	},
+	"sitemapLocation": "sitemap.json"
+}

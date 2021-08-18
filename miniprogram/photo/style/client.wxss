@@ -1,0 +1,49 @@
+ page{
+	 background-color: #fff;
+ }
+ .btn.bg-skin1 {
+ 	color: #fff !important;
+ 	background-color: #294DE3 !important;
+ 	box-shadow: 5rpx 5rpx 5rpx #edf0fa;
+ }
+
+ .card-menu {
+ 	border: 1rpx solid #D2DAF9 !important;
+ 	box-shadow: 5rpx 5rpx 15rpx #edf0fa!important;
+ }
+
+ .text-pic-list-box .item, .form-box {
+	border: 1rpx solid #D2DAF9 !important;
+	box-shadow: 5rpx 5rpx 15rpx #edf0fa !important;
+}
+
+.search-form-client{
+	background-color: #fff!important;
+}
+
+ .btn.bg-skin1.light {
+ 	background-color: #faf4fb !important;
+ 	color: #294DE3 !important;
+ }
+
+ .btn.large {
+ 	width: 500rpx;
+ 	border-radius: 40rpx;
+ 	background-color: #5B77EC !important;
+ 	align-self: center;
+ 	font-weight: normal !important;
+ 	height: 60rpx;
+ }
+
+ .search-form {
+ 	border-radius: 20rpx !important;
+ }
+
+ .icon-search {
+ 	color: #294DE3 !important;
+ 	font-size: 30rpx;
+ }
+
+ .comm-list.card-menu {
+ 	border-radius: 20rpx !important;
+ }

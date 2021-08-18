@@ -1,0 +1,148 @@
+{
+    "setting": {},
+    "condition": {
+        "plugin": {
+            "list": []
+        },
+        "game": {
+            "list": []
+        },
+        "gamePlugin": {
+            "list": []
+        },
+        "miniprogram": {
+            "list": [
+                 
+                {
+                    "name": "Photo 1.0.0 个人中心",
+                    "pathName": "photo/pages/my/index/my_index",
+                    "query": "",
+                    "scene": null
+                },
+                {
+                    "name": "Photo 1.5.1 搜索",
+                    "pathName": "photo/pages/search/search",
+                    "query": "",
+                    "scene": null
+                },
+                {
+                    "name": "Photo 1.0.1 个人中心-修改个人资料",
+                    "pathName": "photo/pages/my/base/my_base",
+                    "query": "",
+                    "scene": null
+				},
+				{
+                    "name": "Photo 1.0.1 个人中心-我创建的相册",
+                    "pathName": "photo/pages/my/album/my_album",
+                    "query": "",
+                    "scene": null
+                },
+                {
+                    "name": "Photo 1.1.1 注册第一步",
+                    "pathName": "photo/pages/register/reg_step1",
+                    "query": "",
+                    "scene": null
+                },
+                {
+                    "name": "Photo 1.1.2 注册第2步",
+                    "pathName": "photo/pages/register/reg_step2",
+                    "query": "",
+                    "scene": null
+                },
+                {
+                    "name": "Photo 1.1.3 注册第3步",
+                    "pathName": "photo/pages/register/reg_step3",
+                    "query": "",
+                    "scene": null
+                },  
+                
+				{
+					"name": "Photo1.3.1 相册首页",
+					"pathName": "photo/pages/album/album_index",
+					"query": "",
+					"scene": null
+				},
+				{
+					"name": "Photo1.3.2 相册添加",
+					"pathName": "photo/pages/album/album_add",
+					"query": "",
+					"scene": null
+				},
+				{
+					"name": "Photo1.3.3 相册详细",
+					"pathName": "photo/pages/album/album_detail",
+					"query": "id=c4747cd45f93dbeb001bc7244b921875",
+					"scene": null
+				},
+				{
+					"name": "Photo1.3.4 相册编辑",
+					"pathName": "photo/pages/album/album_edit",
+					"query": "id=c4747cd45f8d0c720015ae281841cd9f",
+					"scene": null
+				},
+              
+                {
+                    "name": "Photo 1.99.0 关于我们",
+                    "pathName": "photo/pages/about/about",
+                    "query": "",
+                    "scene": null
+                },
+                {
+                    "name": "Photo 1.8.1 后台管理-登录",
+                    "pathName": "photo/pages/admin/index/admin_login",
+                    "query": "",
+                    "scene": null
+                },
+                {
+                    "name": "Photo 1.8.2 后台管理-首页",
+                    "pathName": "photo/pages/admin/index/admin_home",
+                    "query": "",
+                    "scene": null
+                },
+                {
+                    "name": "Photo 1.8.4 后台管理-用户管理",
+                    "pathName": "photo/pages/admin/user/admin_user_list",
+                    "query": "",
+                    "scene": null
+                },
+                {
+                    "name": "Photo 1.8.5 后台管理-用户详情",
+                    "pathName": "photo/pages/admin/user/admin_user_detail",
+                    "query": "id=5",
+                    "scene": null
+				},
+				{
+					"name": "Photo1.8.12 后台管理-相册管理",
+					"pathName": "photo/pages/admin/album/admin_album_list",
+					"query": "",
+					"scene": null
+				},
+                {
+                    "name": "Photo 1.8.8 后台管理-公告通知管理",
+                    "pathName": "photo/pages/admin/news/admin_news_list",
+                    "query": "id=5",
+                    "scene": null
+                },
+                {
+                    "name": "Photo 1.8.9 后台管理-公告通知添加",
+                    "pathName": "photo/pages/admin/news/admin_news_add",
+                    "query": "id=5",
+                    "scene": null
+                },
+                {
+                    "name": "Photo 1.8.10 后台管理-公告通知修改",
+                    "pathName": "photo/pages/admin/news/admin_news_edit",
+                    "query": "id=d9ea4cfd5f993c7500268db23de85ed1",
+                    "scene": null
+                },
+                {
+                    "name": "Photo 1.8.11 后台管理-平台参数设置",
+                    "pathName": "photo/pages/admin/setup/admin_setup",
+                    "query": "",
+                    "scene": null
+                } 
+                 
+            ]
+        }
+    }
+}
