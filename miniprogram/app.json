@@ -43,7 +43,7 @@
 			},
 			{
 				"pagePath": "photo/pages/album/album_add", 
-				"text": "添加",
+				"text": "创建",
 				"iconPath": "/photo/images/tabbar/add.png",
 				"selectedIconPath": "/photo/images/tabbar/add_cur.png"
 			},
