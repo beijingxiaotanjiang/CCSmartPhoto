@@ -2,12 +2,14 @@
 # 项目介绍
 
 
-- 本小程序包括校庆公告，校史大事记，校庆指南，活动安排，校友捐赠，返校信息，校友登记，校庆头像等八大功能模块！
-- 让同学们与校友们不在学校也能参与到校庆活动之中。动动手指，你也一样可以亲身参加校庆活动！为亲爱的母校应援！ 
+- 本小程序采用腾讯小程序云开发技术，不需要单独部署服务器和服务端程序
+- 功能模块包括相册用户注册，相册列表，相册分类，相册发布，相册分享，后台管理等6大功能模块！ 
+
+# UI设计思路
+ ![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/173820_e626c51a_9240987.png "微信图片_20210819173717.png")
 
 # 功能说明
- ![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/125746_99c192dd_9240987.png "func导图1 (2).png")
-
+ ![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/173831_e93f0ba7_9240987.png "func导图1 (2).png")
 
 # 技术运用
 
@@ -16,25 +18,21 @@
 - 小程序本身的即用即走，适合小工具的使用场景，也适合程序的开发。
 
 # 项目效果截图
- ![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/125815_8cbc1286_9240987.png "首页.png")
-![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/125833_1b84903b_9240987.png "校庆头像.png")
-![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/125841_f0985c39_9240987.png "个人中心.png")
-
-![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/125850_46bfa19c_9240987.png "校友名录.png")
-![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/125859_07e6d7a5_9240987.png "校庆活动.png")
-![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/125921_6d4b7229_9240987.png "校庆公告.png")
-![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/125932_338e6096_9240987.png "校友登记.png")
+ ![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/173852_14ee53f2_9240987.png "相册列表.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/173904_749b8d94_9240987.png "相册详细.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/173915_21a8f47a_9240987.png "创建相册.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/173923_eaa92d04_9240987.png "个人中心.png")
 
 # 项目后台截图
- ![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/125953_27db85a2_9240987.png "后台首页.png")
-![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/130007_7b599b2b_9240987.png "后台用户管理.png")
- 
+ ![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/173931_992d8fe4_9240987.png "后台登录.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/173940_ac5a8572_9240987.png "后台管理首页.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/173949_39cb6013_9240987.png "后台相册管理.png")
 
 # 部署教程：
 
 ### 1 源码导入微信开发者工具
- ![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/130015_656fb0c4_9240987.png "导入.png")
   
+  ![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/174330_6cb06b72_9240987.png "创建.png")
 
  
 
@@ -47,23 +45,19 @@
  
 
 #### 3 云函数及配置
-- 本项目使用到了一个云函数cel_cloud
- ![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/130041_829c6420_9240987.png "云函数内终端打开0.png")
+- 本项目使用到了一个云函数photo_cloud 
 
 
-- 在云函数cloudfunctions文件夹下选择云函数cel_cloud , 右键选择在终端中打开,然后执行 
+- 在云函数cloudfunctions文件夹下选择云函数photo_cloud  , 右键选择在终端中打开,然后执行 
 - npm install –product
-
- ![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/130106_f20019b0_9240987.png "云函数内终端打开.png")
-![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/130116_b153ecbc_9240987.png "安装云函数包.png")
-
+![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/174028_0130fc9b_9240987.png "安装云函数依赖0.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/174042_f9328a0e_9240987.png "安装云函数依赖.png")
 
  
 
-- 打开cloudfunctions/cel_cloud/comm/ccmini_config.js文件，配置环境ID和后台管理员手机号码
+- 打开cloudfunctions/photo_cloud /comm/ccmini_config.js文件，配置环境ID和后台管理员手机号码
 
  ![输入图片说明](https://images.gitee.com/uploads/images/2021/0811/232806_b0477e47_9240987.png "云函数配置.png")
-
 
  
 
@@ -79,7 +73,7 @@
 - [服务端时间时区TZ] =>Asia/Shanghai
 - [函数内存] =>128M   
 - [函数超时时间] => 20秒
- ![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/130402_055813b9_9240987.png "函数配置.png")
+ ![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/174054_cfd5b34b_9240987.png "云函数配置.png")
 
  
 
@@ -91,7 +85,7 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/0811/233716_fccfac0e_9240987.png "业务域名.png")
 
 #### 7  上传云函数&指定云环境ID
- ![输入图片说明](https://images.gitee.com/uploads/images/2021/0813/130234_f65b4004_9240987.png "上传到云.png")
+ ![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/174120_a089d92c_9240987.png "云函数上传.png")
 
 ### 至此完全部署配置完毕。
 
