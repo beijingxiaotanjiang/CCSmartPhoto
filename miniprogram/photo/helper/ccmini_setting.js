@@ -11,7 +11,7 @@
   	PROJECT_SWITCH: ['album_add', 'my_index', 'album_index'],
   	PROJECT_IS_SUB: false, // 分包
   	PROJECT_NAME: 'CC相册小程序',
-  	PROJECT_VER: 'CCPhoto-Cli(V1.5 Build20210816)', //升级必须，请勿修改
+  	PROJECT_VER: 'CCPhoto-Cli(V1.5 Build20210828)', //升级必须，请勿修改
   	PROJECT_NEWS_CATE: '公告通知',
 
   	TEST_MODE: false,
