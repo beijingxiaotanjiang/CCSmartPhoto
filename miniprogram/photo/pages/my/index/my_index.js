@@ -61,10 +61,10 @@ Page({
 
 	//登录
 	_login: async function () {
-	 
-		PassportBiz.clearToken(); 
 
-		await PassportBiz.loginSilence(this); 
+		PassportBiz.clearToken();
+
+		await PassportBiz.loginSilence(this);
 
 		// 取得token里的信息
 		let token = PassportBiz.getToken();
@@ -72,7 +72,7 @@ Page({
 			// 先用token里信息渲染
 			let user = {};
 			user.USER_PIC = token.pic;
-			user.USER_NAME = token.name; 
+			user.USER_NAME = token.name;
 			user.USER_SEX = token.sex;
 			user.USER_STATUS = token.status;
 
@@ -84,6 +84,10 @@ Page({
 			this._getUserInfo();
 
 		} else {
+			this.setData({
+				user: null
+			});
+
 			// 未登录下  获取用户账号信息 
 			let params = {
 				fields: 'USER_TYPE,USER_PIC,USER_NAME,USER_PIC,USER_NAME,USER_SEX,USER_STATUS'
