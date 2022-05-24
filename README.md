@@ -58,13 +58,7 @@
 #### 3 云函数及配置
 - 本项目使用到了一个云函数photo_cloud 
 
-
-- 在云函数cloudfunctions文件夹下选择云函数photo_cloud  , 右键选择在终端中打开,然后执行 
-- npm install –product
-![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/174028_0130fc9b_9240987.png "安装云函数依赖0.png")
-![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/174042_f9328a0e_9240987.png "安装云函数依赖.png")
-
--  **如提示npm无法识别，请先恶补npm和node.js基础知识：https://www.runoob.com/nodejs/nodejs-npm.html** 
+ 
 
 
  
@@ -82,7 +76,11 @@
  ![输入图片说明](https://images.gitee.com/uploads/images/2021/0811/232832_6053aae0_9240987.png "客户端配置.png")
 
 
-#### 5  云函数配置
+#### 5  上传云函数&指定云环境ID
+ ![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/174120_a089d92c_9240987.png "云函数上传.png")
+
+
+#### 6  云函数配置
 - 在微信开发者工具-》云开发-》云函数-》对指定的函数添加环境变量 
 - [服务端时间时区TZ] =>Asia/Shanghai
 - [函数内存] =>128M   
@@ -90,17 +88,7 @@
  ![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/174054_cfd5b34b_9240987.png "云函数配置.png")
 
  
-
-#### 6  设置图片域名信任关系
-- 进入小程序 开发管理=》开发设置=》服务器域名 =》downloadFile合法域名	
-- 添加2个域名：
-- 1）你的云存储域名，格式类似：https://1234-test-pi5po-1250248.tcb.qcloud.la
-- 2）微信头像域名：https://thirdwx.qlogo.cn 
-![输入图片说明](https://images.gitee.com/uploads/images/2021/0811/233716_fccfac0e_9240987.png "业务域名.png")
-
-#### 7  上传云函数&指定云环境ID
- ![输入图片说明](https://images.gitee.com/uploads/images/2021/0819/174120_a089d92c_9240987.png "云函数上传.png")
-
+ 
 ### 至此完全部署配置完毕。
 
 ### 在线演示：
